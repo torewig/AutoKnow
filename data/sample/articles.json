@@ -1,0 +1,182 @@
+[
+  {
+    "url": "https://example.invalid/sample/1",
+    "title": "SAMPLE — claim about oil jobs",
+    "claim": "Fabricated sample claim A.",
+    "target": "Jonas Gahr Støre",
+    "verdict_raw": "Delvis sant",
+    "published": "2024-01-15",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/2",
+    "title": "SAMPLE — claim about tax levels",
+    "claim": "Fabricated sample claim B.",
+    "target": "Erna Solberg (Høyre)",
+    "verdict_raw": "Faktisk helt feil",
+    "published": "2024-02-03",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/3",
+    "title": "SAMPLE — claim about immigration",
+    "claim": "Fabricated sample claim C.",
+    "target": "Sylvi Listhaug",
+    "verdict_raw": "Faktisk helt feil",
+    "published": "2024-02-11",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/4",
+    "title": "SAMPLE — claim about fuel prices",
+    "claim": "Fabricated sample claim D.",
+    "target": "Trygve Slagsvold Vedum",
+    "verdict_raw": "Delvis sant",
+    "published": "2024-02-20",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/5",
+    "title": "SAMPLE — claim about welfare",
+    "claim": "Fabricated sample claim E.",
+    "target": "Kirsti Bergstø (SV)",
+    "verdict_raw": "Faktisk helt sant",
+    "published": "2024-03-02",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/6",
+    "title": "SAMPLE — claim about crime",
+    "claim": "Fabricated sample claim F.",
+    "target": "Fremskrittspartiet",
+    "verdict_raw": "Delvis feil",
+    "published": "2024-03-10",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/7",
+    "title": "SAMPLE — claim about housing",
+    "claim": "Fabricated sample claim G.",
+    "target": "Bjørnar Moxnes",
+    "verdict_raw": "Delvis sant",
+    "published": "2024-03-18",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/8",
+    "title": "SAMPLE — claim about climate",
+    "claim": "Fabricated sample claim H.",
+    "target": "Arild Hermstad (MDG)",
+    "verdict_raw": "Faktisk helt sant",
+    "published": "2024-03-25",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/9",
+    "title": "SAMPLE — claim about defense",
+    "claim": "Fabricated sample claim I.",
+    "target": "Guri Melby, Venstre",
+    "verdict_raw": "Delvis feil",
+    "published": "2024-04-05",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/10",
+    "title": "SAMPLE — claim about schools",
+    "claim": "Fabricated sample claim J.",
+    "target": "Tonje Brenna",
+    "verdict_raw": "Uavgjort",
+    "published": "2024-04-14",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/11",
+    "title": "SAMPLE — claim about NATO",
+    "claim": "Fabricated sample claim K.",
+    "target": "Espen Barth Eide",
+    "verdict_raw": "Faktisk helt sant",
+    "published": "2024-04-20",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/12",
+    "title": "SAMPLE — claim about pensions",
+    "claim": "Fabricated sample claim L.",
+    "target": "Høyre",
+    "verdict_raw": "Delvis feil",
+    "published": "2024-04-28",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/13",
+    "title": "SAMPLE — claim about fisheries",
+    "claim": "Fabricated sample claim M.",
+    "target": "Marit Arnstad, Senterpartiet",
+    "verdict_raw": "Delvis sant",
+    "published": "2024-05-03",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/14",
+    "title": "SAMPLE — claim about healthcare",
+    "claim": "Fabricated sample claim N.",
+    "target": "Kjell Ingolf Ropstad (KrF)",
+    "verdict_raw": "Faktisk helt feil",
+    "published": "2024-05-10",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/15",
+    "title": "SAMPLE — claim about tax cuts",
+    "claim": "Fabricated sample claim O.",
+    "target": "Henrik Asheim",
+    "verdict_raw": "Delvis sant",
+    "published": "2024-05-18",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/16",
+    "title": "SAMPLE — non-political target",
+    "claim": "Fabricated sample claim P.",
+    "target": "VG Nett (media)",
+    "verdict_raw": "Delvis feil",
+    "published": "2024-05-25",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/17",
+    "title": "SAMPLE — foreign target",
+    "claim": "Fabricated sample claim Q.",
+    "target": "Donald Trump",
+    "verdict_raw": "Faktisk helt feil",
+    "published": "2024-06-01",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/18",
+    "title": "SAMPLE — claim about forestry",
+    "claim": "Fabricated sample claim R.",
+    "target": "Arbeiderpartiet",
+    "verdict_raw": "Delvis sant",
+    "published": "2024-06-07",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/19",
+    "title": "SAMPLE — claim about EU",
+    "claim": "Fabricated sample claim S.",
+    "target": "Hans Andreas Limi (FrP)",
+    "verdict_raw": "Delvis feil",
+    "published": "2024-06-14",
+    "body": "SAMPLE BODY — do not cite."
+  },
+  {
+    "url": "https://example.invalid/sample/20",
+    "title": "SAMPLE — claim about farming",
+    "claim": "Fabricated sample claim T.",
+    "target": "Sandra Borch",
+    "verdict_raw": "Faktisk helt sant",
+    "published": "2024-06-21",
+    "body": "SAMPLE BODY — do not cite."
+  }
+]
